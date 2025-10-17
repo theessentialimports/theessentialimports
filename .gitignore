@@ -1,0 +1,48 @@
+###############################
+# Dependencies
+###############################
+node_modules/
+
+###############################
+# Build output / caches
+###############################
+.next/
+.turbo/
+dist/
+coverage/
+*.log
+
+###############################
+# TypeScript incremental build info
+###############################
+tsconfig.tsbuildinfo
+
+###############################
+# Env files (keep examples tracked)
+###############################
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+!.env.example
+!.env.production.example
+
+###############################
+# OS / Editor junk
+###############################
+.DS_Store
+*.swp
+*.swo
+
+###############################
+# Prisma / local DB (dev only)
+###############################
+prisma/dev.db
+prisma/dev.db-journal
+
+###############################
+# Misc generated assets
+###############################
+public/.DS_Store
+

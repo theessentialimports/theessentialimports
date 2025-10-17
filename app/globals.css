@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-brand-cream text-brand-dark antialiased;
+}
+
+::selection {
+  background: #C17F2E;
+  color: #FAF7F2;
+}
+
+/* Animation primitives */
+@layer utilities {
+  .animate-fade-in {
+    animation: fade-in 300ms ease-out both;
+  }
+  .animate-fade-in-slow {
+    animation: fade-in 600ms ease-out both;
+  }
+  .animate-slide-up {
+    animation: slide-up 300ms cubic-bezier(.16,.84,.44,1) both;
+  }
+  .animate-scale-in {
+    animation: scale-in 250ms cubic-bezier(.16,.84,.44,1) both;
+  }
+  .animate-pulse-soft {
+    animation: pulse-soft 1500ms ease-in-out infinite;
+  }
+  .animate-shine {
+    animation: shine 1s ease-in-out infinite;
+  }
+}
+
+@keyframes fade-in { from { opacity: 0 } to { opacity: 1 } }
+@keyframes slide-up { from { opacity:0; transform: translateY(8px) } to { opacity:1; transform: translateY(0) } }
+@keyframes scale-in { from { opacity:0; transform: scale(.96) } to { opacity:1; transform: scale(1) } }
+@keyframes pulse-soft { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+
+@keyframes shine {
+  0% { transform: translateX(-120%); }
+  50% { transform: translateX(0%); }
+  100% { transform: translateX(120%); }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in, .animate-fade-in-slow, .animate-slide-up, .animate-scale-in, .animate-pulse-soft { animation: none; }
+}

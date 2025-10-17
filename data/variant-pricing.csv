@@ -1,0 +1,128 @@
+slug,label,priceCents,inStock,perUnitInfo,processingTimeDays,sortOrder
+lavender-essential-oil,15 ml,1299,120,,3,1
+lavender-essential-oil,100 ml,5499,60,$54.99 / 100ml,3,2
+lavender-essential-oil,500 ml,19999,20,$39.99 / 100ml,3,3
+lavender-essential-oil,1 kg,34999,8,$34.99 / 100ml,5,4
+lavender-essential-oil,5 kg,152499,2,$30.49 / 100ml,5,5
+lavender-essential-oil,12 kg,339999,1,$28.33 / 100ml,7,6
+lavender-essential-oil,20 kg,529999,0,$26.50 / 100ml,10,7
+lavender-essential-oil,185 kg,0,0,Contact us,14,8
+peppermint-essential-oil,15 ml,999,150,,3,1
+peppermint-essential-oil,100 ml,4299,80,$42.99 / 100ml,3,2
+peppermint-essential-oil,500 ml,15499,25,$30.99 / 100ml,3,3
+peppermint-essential-oil,1 kg,27499,10,$27.49 / 100ml,3,4
+peppermint-essential-oil,5 kg,124999,2,$25.00 / 100ml,5,5
+peppermint-essential-oil,12 kg,269999,1,$22.50 / 100ml,7,6
+peppermint-essential-oil,20 kg,429999,0,$21.50 / 100ml,10,7
+peppermint-essential-oil,185 kg,0,0,Contact us,14,8
+lemon-essential-oil,15 ml,899,180,,3,1
+lemon-essential-oil,100 ml,1499,90,$14.99 / 100ml,3,2
+lemon-essential-oil,500 ml,5299,40,$10.60 / 100ml,3,3
+lemon-essential-oil,1 L,9099,25,$9.10 / 100ml,3,4
+lemon-essential-oil,5 kg,38751,6,$77.51 / kg,5,5
+lemon-essential-oil,12 kg,85378,3,$71.15 / kg,7,6
+lemon-essential-oil,20 kg,137778,2,$68.89 / kg,10,7
+lemon-essential-oil,185 kg,0,0,Contact us,14,8
+orange-essential-oil,15 ml,899,150,,3,1
+orange-essential-oil,100 ml,1599,85,$15.99 / 100ml,3,2
+orange-essential-oil,500 ml,5799,30,$11.60 / 100ml,3,3
+orange-essential-oil,1 kg,9999,18,$10.00 / 100ml,3,4
+orange-essential-oil,5 kg,45499,4,$91.00 / kg,5,5
+orange-essential-oil,12 kg,99999,2,$83.33 / kg,7,6
+orange-essential-oil,20 kg,164999,1,$82.50 / kg,10,7
+orange-essential-oil,185 kg,0,0,Contact us,14,8
+lemongrass-essential-oil,15 ml,999,140,,3,1
+lemongrass-essential-oil,100 ml,1899,70,$18.99 / 100ml,3,2
+lemongrass-essential-oil,500 ml,6699,28,$13.40 / 100ml,3,3
+lemongrass-essential-oil,1 kg,11499,15,$11.50 / 100ml,3,4
+lemongrass-essential-oil,5 kg,52499,4,$105.00 / kg,5,5
+lemongrass-essential-oil,12 kg,114999,2,$95.83 / kg,7,6
+lemongrass-essential-oil,20 kg,184999,1,$92.50 / kg,10,7
+lemongrass-essential-oil,185 kg,0,0,Contact us,14,8
+bergamot-essential-oil,15 ml,1499,120,,3,1
+bergamot-essential-oil,100 ml,6499,55,$64.99 / 100ml,3,2
+bergamot-essential-oil,500 ml,22999,18,$46.00 / 100ml,3,3
+bergamot-essential-oil,1 kg,39999,10,$40.00 / 100ml,3,4
+bergamot-essential-oil,5 kg,182499,2,$36.50 / 100ml,5,5
+bergamot-essential-oil,12 kg,409999,1,$34.17 / 100ml,7,6
+bergamot-essential-oil,20 kg,659999,0,$33.00 / 100ml,10,7
+bergamot-essential-oil,185 kg,0,0,Contact us,14,8
+cinnamon-bark-essential-oil,10 ml,1599,110,,3,1
+cinnamon-bark-essential-oil,50 ml,5999,50,$119.98 / 100ml,3,2
+cinnamon-bark-essential-oil,100 ml,10999,35,$109.99 / 100ml,3,3
+cinnamon-bark-essential-oil,500 ml,44999,12,$90.00 / 100ml,3,4
+cinnamon-bark-essential-oil,1 kg,78999,6,$79.00 / 100ml,3,5
+cinnamon-bark-essential-oil,5 kg,374999,2,$75.00 / 100ml,7,6
+cinnamon-bark-essential-oil,20 kg,0,0,Contact us,14,7
+eucalyptus-essential-oil,15 ml,899,200,,3,1
+eucalyptus-essential-oil,100 ml,1899,95,$18.99 / 100ml,3,2
+eucalyptus-essential-oil,500 ml,6999,34,$14.00 / 100ml,3,3
+eucalyptus-essential-oil,1 kg,11999,18,$12.00 / 100ml,3,4
+eucalyptus-essential-oil,5 kg,54999,4,$110.00 / kg,5,5
+eucalyptus-essential-oil,12 kg,122999,2,$102.50 / kg,7,6
+eucalyptus-essential-oil,20 kg,194999,1,$97.50 / kg,10,7
+eucalyptus-essential-oil,185 kg,0,0,Contact us,14,8
+geranium-essential-oil,15 ml,1799,130,,3,1
+geranium-essential-oil,100 ml,7499,60,$74.99 / 100ml,3,2
+geranium-essential-oil,500 ml,26999,22,$54.00 / 100ml,3,3
+geranium-essential-oil,1 kg,46999,10,$47.00 / 100ml,3,4
+geranium-essential-oil,5 kg,214999,2,$43.00 / 100ml,7,5
+geranium-essential-oil,12 kg,469999,1,$39.17 / 100ml,10,6
+geranium-essential-oil,20 kg,739999,0,$37.00 / 100ml,12,7
+geranium-essential-oil,185 kg,0,0,Contact us,16,8
+juniper-berry-essential-oil,10 ml,1599,140,,3,1
+juniper-berry-essential-oil,50 ml,5799,70,$115.98 / 100ml,3,2
+juniper-berry-essential-oil,100 ml,9999,40,$99.99 / 100ml,3,3
+juniper-berry-essential-oil,500 ml,40999,16,$82.00 / 100ml,3,4
+juniper-berry-essential-oil,1 kg,69999,8,$70.00 / 100ml,3,5
+juniper-berry-essential-oil,5 kg,329999,2,$66.00 / 100ml,7,6
+juniper-berry-essential-oil,20 kg,0,0,Contact us,14,7
+rose-essential-oil,5 ml,3999,90,,3,1
+rose-essential-oil,15 ml,10999,45,$73.33 / 5ml,3,2
+rose-essential-oil,30 ml,19999,25,$66.66 / 5ml,3,3
+rose-essential-oil,100 ml,59999,10,$59.99 / 5ml,3,4
+rose-essential-oil,500 ml,259999,4,$52.00 / 5ml,3,5
+rose-essential-oil,1 kg,459999,2,$46.00 / 5ml,7,6
+rose-essential-oil,5 kg,0,0,Contact us,14,7
+vetivert-essential-oil,10 ml,2499,100,,3,1
+vetivert-essential-oil,50 ml,8999,50,$179.98 / 100ml,3,2
+vetivert-essential-oil,100 ml,15999,28,$159.99 / 100ml,3,3
+vetivert-essential-oil,500 ml,64999,8,$130.00 / 100ml,3,4
+vetivert-essential-oil,1 kg,114999,4,$115.00 / 100ml,3,5
+vetivert-essential-oil,5 kg,0,0,Contact us,10,6
+patchouli-essential-oil,15 ml,1399,150,,3,1
+patchouli-essential-oil,100 ml,5899,70,$58.99 / 100ml,3,2
+patchouli-essential-oil,500 ml,21499,22,$43.00 / 100ml,3,3
+patchouli-essential-oil,1 kg,37499,10,$37.50 / 100ml,3,4
+patchouli-essential-oil,5 kg,169999,2,$34.00 / 100ml,7,5
+patchouli-essential-oil,20 kg,0,0,Contact us,14,6
+palmarosa-essential-oil,15 ml,1399,140,,3,1
+palmarosa-essential-oil,100 ml,5799,65,$57.99 / 100ml,3,2
+palmarosa-essential-oil,500 ml,19999,20,$40.00 / 100ml,3,3
+palmarosa-essential-oil,1 kg,34999,9,$35.00 / 100ml,3,4
+palmarosa-essential-oil,5 kg,157499,2,$31.50 / 100ml,7,5
+palmarosa-essential-oil,20 kg,0,0,Contact us,14,6
+rosemary-essential-oil,15 ml,1099,160,,3,1
+rosemary-essential-oil,100 ml,4299,80,$42.99 / 100ml,3,2
+rosemary-essential-oil,500 ml,15499,26,$31.00 / 100ml,3,3
+rosemary-essential-oil,1 kg,27499,12,$27.50 / 100ml,3,4
+rosemary-essential-oil,5 kg,124999,3,$25.00 / 100ml,7,5
+rosemary-essential-oil,20 kg,0,0,Contact us,14,6
+ylang-ylang-essential-oil,10 ml,2199,100,,3,1
+ylang-ylang-essential-oil,50 ml,7899,55,$157.98 / 100ml,3,2
+ylang-ylang-essential-oil,100 ml,13999,32,$139.99 / 100ml,3,3
+ylang-ylang-essential-oil,500 ml,56999,10,$114.00 / 100ml,3,4
+ylang-ylang-essential-oil,1 kg,99999,5,$100.00 / 100ml,3,5
+ylang-ylang-essential-oil,5 kg,0,0,Contact us,12,6
+jojoba-oil,100 ml,1899,180,,3,1
+jojoba-oil,250 ml,3799,120,$15.20 / 100ml,3,2
+jojoba-oil,500 ml,6299,70,$12.60 / 100ml,3,3
+jojoba-oil,1 L,10999,40,$11.00 / 100ml,3,4
+jojoba-oil,5 L,49999,10,$10.00 / 100ml,3,5
+jojoba-oil,20 L,0,0,Contact us,10,6
+coconut-oil,100 ml,1299,200,,3,1
+coconut-oil,250 ml,2399,140,$9.60 / 100ml,3,2
+coconut-oil,500 ml,3999,90,$8.00 / 100ml,3,3
+coconut-oil,1 L,6999,55,$7.00 / 100ml,3,4
+coconut-oil,5 L,31999,15,$6.40 / 100ml,3,5
+coconut-oil,20 L,0,0,Contact us,10,6

@@ -1,0 +1,183 @@
+// Prisma schema for theessentialimports
+// Added ProductVariant model & cart item variant reference for size/price tiers (multi-size pricing UI)
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  id          Int       @id @default(autoincrement())
+  name        String
+  slug        String    @unique
+  description String?
+  products    Product[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model Product {
+  id               Int       @id @default(autoincrement())
+  name             String
+  slug             String    @unique
+  category         Category  @relation(fields: [categoryId], references: [id])
+  categoryId       Int
+  shortDescription String?
+  description      String?
+  origin           String?
+  aromaProfile     String?
+  unitSize         String?
+  priceCents       Int
+  imageUrl         String?
+  isFeatured       Boolean   @default(false)
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+  orderItems       OrderItem[]
+  cartItems        CartItem[]
+  variants         ProductVariant[]
+}
+
+model ProductVariant {
+  id          Int      @id @default(autoincrement())
+  product     Product  @relation(fields: [productId], references: [id])
+  productId   Int
+  label       String   // e.g. 15 ml, 100 ml, 500 ml
+  sizeDisplay String?  // optional additional display (e.g. "5 kg ($77.51/kg)")
+  priceCents  Int
+  perUnitInfo String?  // e.g. $77.51/kg
+  sortOrder   Int      @default(0)
+  inStock     Int      @default(0)
+  processingTimeDays Int @default(3)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  cartItems   CartItem[]
+  @@index([productId])
+  @@unique([productId, label])
+}
+
+model User {
+  id        String   @id @default(cuid())
+  username  String   @unique
+  email     String   @unique
+  name      String?
+  firstName String?
+  lastName  String?
+  birthDate DateTime?
+  passwordHash String
+  role      String   @default("USER")
+  createdAt DateTime @default(now())
+  orders    Order[]
+  addresses Address[]
+  cartItems CartItem[]
+  passwordResetTokens PasswordResetToken[]
+}
+
+model CartItem {
+  id        Int      @id @default(autoincrement())
+  sessionId String?                        // guest cart linkage
+  user      User?    @relation(fields: [userId], references: [id])
+  userId    String?                       // logged-in user cart linkage
+  product   Product  @relation(fields: [productId], references: [id])
+  productId Int
+  productVariant   ProductVariant? @relation(fields: [productVariantId], references: [id])
+  productVariantId Int?
+  quantity  Int      @default(1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@index([sessionId])
+  @@index([userId])
+  @@unique([sessionId, productId, productVariantId], name: "sessionId_product_var")
+  @@unique([userId, productId, productVariantId], name: "userId_product_var")
+}
+
+model Order {
+  id         Int         @id @default(autoincrement())
+  user       User?       @relation(fields: [userId], references: [id])
+  userId     String?
+  sessionId  String?
+  totalCents Int
+  status     String      @default("pending")
+  createdAt  DateTime    @default(now())
+  updatedAt  DateTime    @updatedAt
+  items      OrderItem[]
+}
+
+model OrderItem {
+  id         Int     @id @default(autoincrement())
+  order      Order   @relation(fields: [orderId], references: [id])
+  orderId    Int
+  product    Product @relation(fields: [productId], references: [id])
+  productId  Int
+  quantity   Int     @default(1)
+  priceCents Int
+}
+
+model Address {
+  id          Int      @id @default(autoincrement())
+  user        User     @relation(fields: [userId], references: [id])
+  userId      String
+  label       String?  // e.g. Home, Work
+  firstName   String
+  lastName    String
+  line1       String
+  line2       String?
+  city        String
+  state       String?
+  postalCode  String
+  country     String   @default("US")
+  phone       String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  isDefault   Boolean  @default(false)
+  @@index([userId])
+}
+
+model CustomerEnquiry {
+  id         Int      @id @default(autoincrement())
+  fullName   String
+  email      String
+  topic      String   // selected query topic
+  message    String   // enquiry details
+  createdAt  DateTime @default(now())
+  resolved   Boolean  @default(false)
+  resolutionNotes String?
+  @@index([email])
+  @@index([createdAt])
+}
+
+// Password reset tokens with single-use semantics
+model PasswordResetToken {
+  id        Int      @id @default(autoincrement())
+  token     String   @unique
+  user      User     @relation(fields: [userId], references: [id])
+  userId    String
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime @default(now())
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+// Snapshot of cart state at payment initiation time.
+model DraftOrder {
+  id                Int      @id @default(autoincrement())
+  sessionId         String?
+  userId            String?
+  subtotalCents     Int
+  shippingCents     Int
+  taxCents          Int
+  grandTotalCents   Int
+  currency          String   @default("USD")
+  integrityHash     String
+  linesJson         String   // JSON serialized line items
+  status            String   @default("draft") // draft | paid | abandoned
+  paymentIntentId   String?  // provider reference (future)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  @@index([sessionId])
+  @@index([userId])
+  @@index([status])
+}
